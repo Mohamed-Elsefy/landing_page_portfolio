@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MH">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/main.css">
+
+    <script src="js/core/app.js" type="module" defer></script>
+
+
+    <title>.Net full stack developer</title>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <!-- navbar  -->
+        <nav>
+            <div class="navbar container">
+                <h1 class="navbar__logo">
+                    <a href="#">
+                        <img src="assets/images/logo.png" alt="MH">
+                        <span>El-Sefy</span>
+                    </a>
+                </h1>
+
+                <button class="navbar__toggle" id="navbar__toggle">
+                    <i class="fa-solid fa-list-ul"></i>
+                </button>
+
+                <ul class="navbar__list" id="nav-menu">
+                    <li><a href="#home" class="navbar__link active">Home</a></li>
+                    <li><a href="#about" class="navbar__link">About</a></li>
+                    <li><a href="#services" class="navbar__link">Services</a></li>
+                    <li><a href="#works" class="navbar__link">Works</a></li>
+                    <li><a href="#clients" class="navbar__link">Clients</a></li>
+                    <li><a href="#team" class="navbar__link">Team</a></li>
+                    <li><a href="#contact" class="navbar__link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- hero section -->
+        <section id="home" class="hero">
+
+            <div class="hero__overlay"></div>
+
+            <div class="hero__content container">
+                <a href="#about" class="hero__scroll">
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
+                <h2 class="hero__title">Hello World</h2>
+
+                <h1 class="hero__subtitle">I Am <span class="typing"></span></h1>
+
+                <ul class="hero__social">
+                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-whatsapp"></i></i></a></li>
+                    <li><a href="#"><i class="fa-regular fa-envelope"></i></a></li>
+                </ul>
+            </div>
+        </section>
+
+    </header>
+
+    <main>
+
+        <!-- about section -->
+        <section id="about" class="about section-padding">
+            <div class="container about__container">
+
+                <div class="card">
+                    <img src="./assets/images/profile.png" alt="About me">
+                </div>
+
+                <div class="about__content">
+                    <h2 class="section-title">About Me</h2>
+
+                    <span class="section-subtitle">Full Stack .net & Web Developer</span>
+
+                    <p class="about__text">I am <strong>Mohamed El-Sefy</strong> Lorem ipsum, dolor sit amet consectetur
+                        adipisicing
+                        elit. Sint cum libero nam dolore consectetur sapiente distinctio quia natus laudantium qui?
+                        Laboriosam nihil corrupti corporis consequuntur quia optio maxime labore suscipit.
+                    </p>
+
+                    <div class="about__skills">
+                        <div class="skill-item" data-progress="95">
+                            <div class="skill-info">
+                                <span class="skill-name">Backend</span>
+                                <span class="skill-value">95%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-item" data-progress="90">
+                            <div class="skill-info">
+                                <span class="skill-name">Frontend</span>
+                                <span class="skill-value">90%</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="about__btns">
+                        <a href="" class="btn btn-primary">Download CV</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- services section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <h2 class="section-title">Services.</h2>
+
+                <div class="services__grid">
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="card__title">Web Development</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-bullhorn"></i>
+                        </div>
+                        <h3 class="card__title">Branding</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-umbrella"></i>
+                        </div>
+                        <h3 class="card__title">Creative Design</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="card__title">Support</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <h3 class="card__title">Fully Responsive</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+
+                    <div class="card">
+                        <div class="card__icon">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3 class="card__title">SEO Optimization</h3>
+                        <p class="card__text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- works section -->
+        <section id="works" class="portfolio section-padding">
+            <div class="container">
+
+                <h2 class="section-title">Portfolio.</h2>
+
+                <ul class="portfolio__filter">
+                    <li class="active" data-filter="all">All</li>
+                    <li data-filter="mobile">Mobile apps</li>
+                    <li data-filter="frontend">Frontend</li>
+                    <li data-filter="backend">Backend</li>
+                </ul>
+
+                <div class="portfolio__grid">
+
+                    <div class="portfolio__item mobile">
+                        <img src="assets/images/img1.jpg" alt="Work 1">
+
+                        <div class="portfolio__overlay">
+                            <h6>Mobile apps</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item frontend">
+                        <img src="assets/images/img2.jpg" alt="Work 2">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item frontend">
+                        <img src="assets/images/img3.png" alt="Work 3">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item frontend">
+                        <img src="assets/images/img4.jpg" alt="Work 4">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item mobile">
+                        <img src="assets/images/img5.jpg" alt="Work 5">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item backend">
+                        <img src="assets/images/img6.webp" alt="Work 6">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio__item backend">
+                        <img src="assets/images/img7.webp" alt="Work 7">
+
+                        <div class="portfolio__overlay">
+                            <h6>Frontend</h6>
+                            <div class="portfolio__icons">
+                                <a href="#"><i class="fa-solid fa-link-slash"></i></a>
+                                <a href="#"><i class="fa-solid fa-magnifying-glass-plus"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Clients section -->
+        <section id="clients" class="testimonials section-padding">
+            <div class="container">
+                <h2 class="section-title">Testimonials.</h2>
+
+                <div class="testimonials__slider">
+
+                    <div class="testimonial-item active">
+                        <div class="testimonials__img">
+                            <img src="assets/images/client.png" alt="Client 1">
+                        </div>
+                        <p class="testimonials__text">" Lorem Ipsum is simply dummy text of the printing and typesetting
+                            industry. Lorem Ipsum has been the industry's standard dummy text ever since. "</p>
+                        <h6 class="testimonials__name">Alex Smith</h6>
+                        <span class="testimonials__role">Envato Customer</span>
+                    </div>
+
+                    <div class="testimonial-item">
+                        <div class="testimonials__img">
+                            <img src="assets/images/client.png" alt="Client 2">
+                        </div>
+                        <p class="testimonials__text">" It is a long established fact that a reader will be distracted
+                            by the readable content of a page when looking at its layout. "</p>
+                        <h6 class="testimonials__name">John Doe</h6>
+                        <span class="testimonials__role">Web Developer</span>
+                    </div>
+
+                </div>
+
+                <div class="testimonials__dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- stats section -->
+        <section class="stats section-padding">
+            <div class="container stats__grid">
+
+                <div class="stat-item card">
+                    <i class="fa-solid fa-users"></i>
+                    <h3 class="counter" data-target="850">0</h3>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div class="stat-item card">
+                    <i class="fa-solid fa-thumbs-up"></i>
+                    <h3 class="counter" data-target="230">0</h3>
+                    <p>Complete Projects</p>
+                </div>
+
+                <div class="stat-item card">
+                    <i class="fa-solid fa-bullhorn"></i>
+                    <h3 class="counter" data-target="9450">0</h3>
+                    <p>Lines Of Code</p>
+                </div>
+
+                <div class="stat-item card">
+                    <i class="fa-solid fa-cloud-arrow-down"></i>
+                    <h3 class="counter" data-target="780">0</h3>
+                    <p>Files Downloaded</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- team section -->
+        <section id="team" class="team section-padding">
+            <div class="container">
+                <div class="section-head text-center">
+                    <h2 class="section-title">Our Team.</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="team__grid">
+
+                    <div class="team-member">
+                        <div class="team-member__img-container">
+                            <img src="assets/images/team1.jpg" alt="Mohamed El-Sefy">
+                            <div class="team-member__overlay">
+                                <ul class="team-member__social">
+                                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="team-member__info">
+                            <h5 class="team-member__name">Mohamed El-Sefy</h5>
+                            <span class="team-member__role">CEO & Founder</span>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="team-member__img-container">
+                            <img src="assets/images/team2.jpg" alt="Ahmed Ali">
+                            <div class="team-member__overlay">
+                                <ul class="team-member__social">
+                                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="team-member__info">
+                            <h5 class="team-member__name">Ahmed Ali</h5>
+                            <span class="team-member__role">Backend Developer</span>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="team-member__img-container">
+                            <img src="assets/images/team1.jpg" alt="Sara Khaled">
+                            <div class="team-member__overlay">
+                                <ul class="team-member__social">
+                                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="team-member__info">
+                            <h5 class="team-member__name">Sara Khaled</h5>
+                            <span class="team-member__role">Frontend Developer</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- contact us  -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+
+                <h2 class="section-title">Contact Us.</h2>
+
+                <div class="contact__info-grid">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-location-arrow"></i>
+                        </div>
+                        <h5>Address</h5>
+                        <p>Itay Al-Baroud / El-Bouhera</p>
+                    </div>
+
+                    <div class="info-item ">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <h5>Email</h5>
+                        <p>mohamedeslefy@gmail.com</p>
+                    </div>
+
+                    <div class="info-item ">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <h5>Phone</h5>
+                        <p>+20 101 7434 901</p>
+                    </div>
+                </div>
+
+                <form class="contact__form" id="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Name" required>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <textarea placeholder="Message" rows="5" required></textarea>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer_content">
+            <div class="footer__social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-behance"></i></a>
+            </div>
+
+            <p class="footer__copy">
+                Copy Right 2026 © By <span>Mohamed El-Sefy</span> All Rights Reserved
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

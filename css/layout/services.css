@@ -1,0 +1,41 @@
+.services {
+    background: var(--second-bg-gradient);
+}
+
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card__icon {
+    width: 80px;
+    height: 80px;
+    background: var(--main-bg-gradient);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 2rem;
+    color: var(--text-main);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover .card__icon {
+    background: none;
+    background-color: var(--accent-color);
+}
+
+.card__title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card__text {
+    font-size: 1rem;
+    line-height: 1.3;
+}

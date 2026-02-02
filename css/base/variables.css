@@ -1,0 +1,14 @@
+/* css/base/variables.css */
+
+:root {
+    --main-bg-gradient: linear-gradient(135deg, #38bdf8 0%, #7c3aed 40%, #1a2a44 100%);
+    --second-bg-gradient: linear-gradient(110deg, #1a2a44 0%, #7c3aed 40%, #38bdf8 100%);
+
+    --accent-color: #314f80;
+    --text-main: #d4e9ff;
+
+    --prim-box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    --second-box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+
+    --font-main: 'Montserrat', sans-serif;
+}

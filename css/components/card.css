@@ -1,0 +1,14 @@
+.card {
+    position: relative;
+    z-index: 1;
+    border-radius: 12px;
+    background: var(--main-bg-gradient);
+    box-shadow: var(--prim-box-shadow);
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.card:hover {
+    box-shadow: var(--second-box-shadow);
+    transform: translateY(-5px);
+}

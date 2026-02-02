@@ -1,0 +1,20 @@
+/* css/main.css */
+
+@import "./base/reset.css";
+@import "./base/variables.css";
+@import "./base/typography.css";
+
+@import "./layout/header.css";
+@import "./layout/hero.css";
+@import "./layout/about.css";
+@import "./layout/services.css";
+@import "./layout/protfolio.css";
+@import "./layout/testimonials.css";
+@import "./layout/stats.css";
+@import "./layout/team.css";
+@import "./layout/contact.css";
+@import "./layout/footer.css";
+
+@import "./components/buttons.css";
+@import "./components/section.css";
+@import "./components/card.css";

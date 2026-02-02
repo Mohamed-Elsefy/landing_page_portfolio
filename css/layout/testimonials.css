@@ -1,0 +1,69 @@
+/* css/layout/testimonial.css */
+
+.testimonials {
+    background:var(--second-bg-gradient);
+}
+
+.testimonials__slider {
+    position: relative;
+    height: 270px;
+}
+
+.testimonial-item {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    text-align: center;
+}
+
+.testimonial-item.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.testimonials__img {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: var(--text-main);
+}
+
+.testimonials__text {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-style: italic;
+}
+
+.testimonials__name {
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.testimonials__role {
+    font-size: .8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.testimonials__dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: var(--text-main);
+}
